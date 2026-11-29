@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-11-28 23:09:54",
+  "updated_utc": "2026-11-29 04:35:45",
   "candidates": 6000,
-  "tcp_alive": 2749,
+  "tcp_alive": 2763,
   "passed": 429,
   "mobile_list": 150,
   "gemini_list": 60,
-  "seconds": 247
+  "seconds": 250
 }
